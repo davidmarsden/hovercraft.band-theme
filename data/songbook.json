@@ -1163,11 +1163,11 @@
     "versions": [
       {
         "label": "Source recording",
-        "title": "Bob Bob Bob — Piers / Boscombe Philosophical Orchestra",
+        "title": "Bob Bob Bob — Piers / Boscombe Philosophical Orchestra (recorded with Pete Gioconda, Brighton)",
         "year": 2015,
         "source": "Boscombe Philosophical Orchestra · Bandcamp",
         "audio": "https://hovercraft.band/uploads/2026/charlie-pepper-bob-bob-bob.mp3",
-        "note": "Used as the source for the Oh Yeah album reconstruction.",
+        "note": "Piers' solo recording made with Pete Gioconda in Brighton, later released on Bandcamp. Used as the source for the Oh Yeah album reconstruction.",
         "visibility": "public",
         "source_url": "https://boscombe-philosophical-orchestra.bandcamp.com/track/bob-bob-bob"
       },

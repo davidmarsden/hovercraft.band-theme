@@ -23,6 +23,8 @@
     {{ partial "hc-contact-page.html" . }}
   {{ else if eq .RelPermalink "/store/" }}
     {{ partial "hc-store-page.html" . }}
+  {{ else if eq .RelPermalink "/archive-edition/" }}
+    {{ partial "hc-archive-edition-page.html" . }}
   {{ else }}
     <main class="hc-content">
       <article class="hc-prose">

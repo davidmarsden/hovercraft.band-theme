@@ -1,7 +1,7 @@
 {{ partial "hc-site-header.html" . }}
 {{ $songSlug := strings.TrimSuffix "/" (strings.TrimPrefix "/lyrics/" .RelPermalink) }}
 {{ $song := index .Site.Data.songbook $songSlug }}
-{{ $releaseLive := default false .Site.Params.hovercraft_release_live }}
+{{ $releaseLive := default false (or .Site.Params.hovercraft_release_live .Site.Data.release_state.live) }}
 {{ $knownCover := or (eq .RelPermalink "/lyrics/cool-jerk/") (eq .RelPermalink "/lyrics/ill-make-love-to-you/") (eq .RelPermalink "/lyrics/season-of-the-witch/") }}
 {{ $isCover := or $knownCover (and $song (eq $song.type "Cover")) }}
 <main class="hc-song-page">
@@ -45,7 +45,7 @@
           {{ end }}
         {{ end }}
       </div>
-      {{ if .Site.Params.hovercraft_release_live }}
+      {{ if (or .Site.Params.hovercraft_release_live .Site.Data.release_state.live) }}
       <aside class="hc-song-page__rail">
         <p class="hc-section-label">02 / The evidence</p>
         <p>The song is the permanent record. Recordings, artwork and versions can change around it.</p>

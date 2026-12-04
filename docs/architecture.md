@@ -68,6 +68,7 @@ The December 2026 release is built behind an explicit opt-in flag. Production de
 
 - Default: `params.hovercraft_release_live` is absent/false, so the homepage reveals neither album title nor track count.
 - Launch: set `params.hovercraft_release_live = true` in site configuration and rebuild.
+- Or, from GitHub: set `"live": true` in `data/release_state.json` and merge. Either switch turns the release on.
 - The launch state introduces **Doomed To Live** and **Oh Yeah** together; neither is treated as a secondary release.
 - Album-specific pages and assets must not be linked, emitted into public navigation, feeds or sitemaps before launch. Finished release content should remain in Git/version-control or non-production previews until the flag is enabled.
 - Do not use a date comparison as the gate. An explicit switch avoids an accidental reveal caused by timezone/build timing and lets the band choose the actual launch moment on 5 December 2026.

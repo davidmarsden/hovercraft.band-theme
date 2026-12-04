@@ -1,7 +1,7 @@
 {{ $release := .Site.Data.releases }}
 {{ $platforms := .Site.Data.platforms }}
 <main class="hc-store">
-  {{ if not .Site.Params.hovercraft_release_live }}
+  {{ if not (or .Site.Params.hovercraft_release_live .Site.Data.release_state.live) }}
   <div data-hc-release hidden>
   {{ end }}
   {{ if true }}
@@ -72,7 +72,7 @@
   </section>
   {{ partial "hc-promo-sale.html" . }}
   {{ end }}
-  {{ if not .Site.Params.hovercraft_release_live }}
+  {{ if not (or .Site.Params.hovercraft_release_live .Site.Data.release_state.live) }}
   </div>
   <div data-hc-public>
   <header class="hc-store-hero">

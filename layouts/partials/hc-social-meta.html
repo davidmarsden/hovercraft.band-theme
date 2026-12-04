@@ -19,7 +19,7 @@
   {{ $image = "https://hovercraft.band/uploads/2026/hovercraft-social-doomed-to-live.jpg" }}
   {{ $imageAlt = "Hovercraft — Doomed To Live release banner." }}
   {{ $description = "Doomed To Live and Oh Yeah — two new Hovercraft records, released together 5 December 2026." }}
-{{ else if and .Site.Params.hovercraft_release_live (eq .RelPermalink "/music/") }}
+{{ else if and (or .Site.Params.hovercraft_release_live .Site.Data.release_state.live) (eq .RelPermalink "/music/") }}
   {{ $image = "https://hovercraft.band/uploads/2026/file-00000000e8a081f48fc132f4b2f4671e.png" }}
   {{ $imageAlt = "Hovercraft — Doomed To Live album artwork." }}
   {{ $description = "Hovercraft return with Doomed To Live and Oh Yeah — released together." }}

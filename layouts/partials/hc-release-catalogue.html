@@ -4,6 +4,7 @@
     <p class="hc-section-label">Released {{ $release.release_date }}</p>
     <h2 id="hc-release-catalogue-title">The records<br>are out.</h2>
     <p>Doomed To Live and Oh Yeah — complete free streaming copies here, with high-resolution download editions available from the Hovercraft store and mainstream streaming links added as each release lands.</p>
+    <p><a class="hc-button" href="/archive-edition/">Read the Archive Edition</a> <span class="hc-ae-link-note">The full story behind every song: scans, set lists, 1996 tapes beside the 2026 recordings.</span></p>
   </header>
 
   {{ range $album := $release.albums }}
@@ -18,6 +19,7 @@
 
     {{ partial "hc-release-links.html" (dict "album" $album "site" $.Site) }}
     {{ partial "hc-player.html" (dict "album" $album "site" $.Site) }}
+    <p class="hc-album__ae"><a class="hc-text-link" href="/archive-edition/#{{ if eq $album.id "doomed-to-live" }}doomed-to-live{{ else }}oh-yeah-album{{ end }}">{{ $album.title }} in the Archive Edition →</a></p>
 
     {{ with $album.sides }}
     <div class="hc-album-sides">

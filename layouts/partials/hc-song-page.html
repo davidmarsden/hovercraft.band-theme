@@ -360,6 +360,7 @@
 
     <nav class="hc-song-page__back" aria-label="Songbook navigation">
       <a href="/lyrics/">← Back to the Songbook</a>
+      {{ if in (slice "to-the-grave" "mr-tooting-brown" "white-limousine" "crazy" "concrete-hill" "superman" "these-days" "killer-blues" "pass-the-night-nurse" "new-pine-overcoat" "ill-make-love-to-you" "cool-jerk" "sweet-thing" "keep-it-together" "i-love-you-and-i" "indie-kid" "now-youre-god-dying-comes" "take-it-or-leave-it" "here-now" "oh-yeah" "bring-my-baby-back" "low" "my-own-little-world" "bob-bob-bob" "season-of-the-witch" "angel") $songSlug }}<a href="/archive-edition/#{{ $songSlug }}">In the Archive Edition →</a>{{ end }}
       <a href="/music/">Hear what escaped early →</a>
     </nav>
   </article>

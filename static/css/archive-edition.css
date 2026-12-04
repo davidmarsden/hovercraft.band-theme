@@ -86,5 +86,5 @@ html{scroll-behavior:smooth}
 .ae-nav a:hover,.ae-nav a:focus,.ae-nav a:focus-visible,.ae-nav a:active{background:transparent!important;color:var(--hc-electric)!important;border-color:var(--hc-electric)!important;outline:none;box-shadow:none!important}
 /* inline copy of the jump links after each section */
 .ae-nav--inline{position:static;border-bottom:0;border-top:2px solid var(--hc-signal)}
-.ae-nav a[aria-current]{color:var(--hc-electric)}
+.ae-nav a.ae-nav__here{color:var(--hc-electric)}
 .ae-nav--inline ul{flex-wrap:wrap!important;white-space:normal;overflow:visible;row-gap:.6rem}

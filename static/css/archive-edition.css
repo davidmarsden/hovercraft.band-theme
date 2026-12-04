@@ -64,3 +64,23 @@ main.hc-ae>.ae-prose,main.hc-ae>.ae-theseus{max-width:52rem}
   .ae-track .ae-hero{order:-1}
   .ae-right{float:none;width:100%;margin:0 0 1.5rem}
 }
+/* section jump links */
+.ae-nav{position:sticky;top:0;z-index:50;background:var(--hc-ink);color:var(--hc-paper);border-bottom:2px solid var(--hc-signal)}
+.ae-nav ul{display:flex!important;flex-wrap:nowrap!important;gap:1.1rem;list-style:none;margin:0 auto;padding:.7rem clamp(1rem,5vw,4rem);max-width:var(--hc-max);overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.ae-nav ul::-webkit-scrollbar{display:none}
+.ae-nav li{max-width:none;flex:0 0 auto;margin:0;padding:0}
+.ae-nav li::before{content:none!important}
+.ae-nav a{color:inherit;text-decoration:none;font-family:var(--hc-mono);text-transform:uppercase;letter-spacing:.1em;font-size:.76rem}
+.ae-nav a:hover,.ae-nav a:focus-visible{color:var(--hc-electric)}
+.ae-nav a.ae-nav__side{display:inline-block;min-width:1.4rem;text-align:center;border:1px solid rgba(238,232,217,.4)}
+.hc-ae [id]{scroll-margin-top:3.4rem}
+html{scroll-behavior:smooth}
+.ae-index{columns:2 18rem;list-style:none;margin:0 auto;padding:1rem clamp(1rem,5vw,4rem) 2rem;max-width:var(--hc-max)}
+.ae-index li{max-width:none;break-inside:avoid;border-bottom:1px solid var(--hc-rule)}
+.ae-index a{display:block;padding:.45rem 0;color:inherit;text-decoration:none;font-family:var(--hc-display);text-transform:uppercase;font-size:1.15rem}
+.ae-index a:hover{color:var(--hc-signal)}
+.ae-index span{font-family:var(--hc-mono);font-size:.75rem;margin-right:.6rem;opacity:.7}
+.ae-top{max-width:var(--hc-max);margin:0 auto;padding:1.5rem clamp(1rem,5vw,4rem)}
+.ae-top a{font-family:var(--hc-mono);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;color:inherit}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ae-nav a:hover,.ae-nav a:focus,.ae-nav a:focus-visible,.ae-nav a:active{background:transparent!important;color:var(--hc-electric)!important;border-color:var(--hc-electric)!important;outline:none;box-shadow:none!important}

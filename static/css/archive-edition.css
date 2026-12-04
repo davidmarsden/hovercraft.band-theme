@@ -88,3 +88,4 @@ html{scroll-behavior:smooth}
 .ae-nav--inline{position:static;border-bottom:0;border-top:2px solid var(--hc-signal)}
 .ae-nav a.ae-nav__here{color:var(--hc-electric)}
 .ae-nav--inline ul{flex-wrap:wrap!important;white-space:normal;overflow:visible;row-gap:.6rem}
+.ae-video{margin:1.2rem 0}.ae-video iframe{width:100%;aspect-ratio:16/9;border:0;display:block}.ae-video .ae-k{margin-top:.4rem}

@@ -64,7 +64,14 @@
     ],
     "lyrics_artwork": "https://hovercraft.band/uploads/2026/image-20260809175134.jpg",
     "lyrics_artwork_alt": "A collage of handwritten song lyrics titled Hovercraft To The Grave, vintage photos, clocks, and various old paper scraps creating a nostalgic and melancholic atmosphere.",
-    "track_artwork": "https://hovercraft.band/uploads/2026/file-000000007fbc81f4b939dbc3e7062d44.png"
+    "track_artwork": "https://hovercraft.band/uploads/2026/file-000000007fbc81f4b939dbc3e7062d44.png",
+    "video": {
+      "label": "To The Grave · Lyric video",
+      "heading": "The lyric video.",
+      "url": "https://youtu.be/iYQoqYKX9YQ",
+      "embed": "https://www.youtube.com/embed/iYQoqYKX9YQ",
+      "note": "The opening track of Doomed To Live, with the lyrics."
+    }
   },
   "mr-tooting-brown": {
     "writer": "Piers \"Charlie Pepper\" Wildman",

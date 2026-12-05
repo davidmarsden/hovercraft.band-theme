@@ -39,7 +39,7 @@
     {{ with $album.bonus }}
     <section class="hc-album-bonus">
       <p class="hc-section-label">Website bonus tracks · archival appendix</p><h3>1996 originals</h3>
-      <p>Three surviving cassette recordings, remixed and remastered. Stream them here and include them in the download edition; they are not part of the official seven-track mainstream streaming release.</p>
+      <p>Three surviving cassette recordings, remixed and remastered. Stream them here and include them in the download edition; they are not on Spotify or the other streaming services (nor is the title track, Oh Yeah).</p>
       <ol class="hc-record-side__tracks">
         {{ range $track := . }}<li><div class="hc-track-row"><div class="hc-track-row__title"><a href="{{ index $track 2 }}">{{ index $track 0 }}</a> <em>{{ index $track 1 }} · site/download bonus</em></div><audio controls preload="none" src="{{ index $track 3 }}">Your browser does not support audio playback.</audio></div></li>{{ end }}
       </ol>

@@ -8,6 +8,8 @@
     {"id":"spotify","label":"Spotify"},
     {"id":"apple-music","label":"Apple Music"},
     {"id":"youtube-music","label":"YouTube Music"},
-    {"id":"bandcamp","label":"Bandcamp"}
+    {"id":"bandcamp","label":"Bandcamp"},
+    {"id":"tidal","label":"Tidal"},
+    {"id":"all","label":"All platforms"}
   ]
 }

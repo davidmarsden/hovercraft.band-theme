@@ -135,7 +135,15 @@
         "https://hovercraft.band/uploads/2026/doomed-to-live-cd-booklet-2026-page-07.jpg",
         "https://hovercraft.band/uploads/2026/doomed-to-live-cd-booklet-2026-page-08.jpg"
       ],
-      "booklet_url": "https://hovercraft.band/uploads/2026/doomed-to-live-cd-booklet-2026.pdf"
+      "booklet_url": "https://hovercraft.band/uploads/2026/doomed-to-live-cd-booklet-2026.pdf",
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/2LppkV4VfrKeTuLGJx9rCM",
+        "youtube-music": "https://music.youtube.com/playlist?list=OLAK5uy_lXdHBJ9TtP_VF3awQ-dquFU4ohbFwjaw0",
+        "tidal": "https://tidal.com/album/566928576",
+        "all": "https://ditto.fm/doomed-to-live",
+        "bandcamp": "https://hovercraftuk.bandcamp.com/album/doomed-to-live"
+      },
+      "smartlink": "https://ditto.fm/doomed-to-live"
     },
     {
       "id": "oh-yeah",
@@ -222,7 +230,14 @@
         "https://hovercraft.band/uploads/2026/oh-yeah-cd-booklet-2026-page-07.jpg",
         "https://hovercraft.band/uploads/2026/oh-yeah-cd-booklet-2026-v2-page-08.jpg"
       ],
-      "booklet_url": "https://hovercraft.band/uploads/2026/oh-yeah-cd-booklet-2026-v2.pdf"
+      "booklet_url": "https://hovercraft.band/uploads/2026/oh-yeah-cd-booklet-2026-v2.pdf",
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/3avsxYtG7cVi7xPQnu4gZN",
+        "youtube-music": "https://music.youtube.com/playlist?list=OLAK5uy_l2EpSGXUTT_QsButRJWrFFeNtU6fB94t4",
+        "tidal": "https://tidal.com/album/567102133",
+        "all": "https://ditto.fm/oh-yeah-hovercraft",
+        "bandcamp": "https://hovercraftuk.bandcamp.com/album/oh-yeah"
+      }
     }
   ],
   "branding": {

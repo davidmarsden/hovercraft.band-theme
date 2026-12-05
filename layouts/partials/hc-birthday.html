@@ -1,0 +1,18 @@
+{{/* Ron's birthday banner. Hidden by default; the script shows it only on 5 December (UK time), so it switches itself on and off. */}}
+<aside class="hc-birthday" id="hc-birthday" hidden aria-label="Birthday message">
+  <p><span aria-hidden="true">🎂</span> <strong>Happy birthday, Ron Nasty.</strong> Thirty years ago he was writing it all down in a house in Grimsby. Today the records are out. Boom Shanka!</p>
+</aside>
+<style>
+  .hc-birthday{background:var(--hc-signal,#ffd400);color:var(--hc-paper,#fff);text-align:center;padding:.7rem 1rem;font-family:var(--hc-mono,monospace);font-size:.95rem;line-height:1.4}
+  .hc-birthday p{margin:0 auto;max-width:60rem}
+</style>
+<script>
+  (function () {
+    try {
+      var d = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", day: "numeric", month: "numeric" }).formatToParts(new Date());
+      var day = 0, month = 0;
+      d.forEach(function (p) { if (p.type === "day") day = +p.value; if (p.type === "month") month = +p.value; });
+      if (day === 5 && month === 12) document.getElementById("hc-birthday").hidden = false;
+    } catch (e) {}
+  })();
+</script>

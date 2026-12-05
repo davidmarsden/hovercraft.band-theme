@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{ partial "hc-site-header.html" . }}
 <main class="hc-home">
+  {{ partial "hc-birthday.html" . }}
   {{ if (or .Site.Params.hovercraft_release_live .Site.Data.release_state.live) }}
   {{ partial "hc-release-hero.html" . }}
   {{ else }}

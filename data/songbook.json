@@ -133,7 +133,14 @@
     ],
     "lyrics_artwork": "https://hovercraft.band/uploads/2026/image-20260807142925.jpg",
     "lyrics_artwork_alt": "A vintage rock 'n' roll-themed setup features a poster of Mr. Tooting Brown, a man in sunglasses and a leather jacket, alongside a crown, a vinyl record, handwritten lyrics, a bottle labeled Rock 'N' Roll, and a syringe on a rustic wooden table.",
-    "track_artwork": "https://hovercraft.band/uploads/2026/file-00000000adc081f49746de457bab59d9.png"
+    "track_artwork": "https://hovercraft.band/uploads/2026/file-00000000adc081f49746de457bab59d9.png",
+    "video": {
+      "label": "Mr Tooting Brown · Lyric video",
+      "heading": "The lyric video.",
+      "url": "https://youtu.be/3AlZUUlYmKI",
+      "embed": "https://www.youtube.com/embed/3AlZUUlYmKI",
+      "note": "Track two of Doomed To Live, with the lyrics."
+    }
   },
   "white-limousine": {
     "writer": "Piers \"Charlie Pepper\" Wildman",

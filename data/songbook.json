@@ -192,7 +192,14 @@
     ],
     "lyrics_artwork": "https://hovercraft.band/uploads/2026/2ad8438a7d.jpg",
     "lyrics_artwork_alt": "A vintage white limousine is parked on a dimly lit street with retro neon signs and a collage of handwritten song lyrics, photographs, and a glass of whiskey in the foreground.",
-    "track_artwork": "https://hovercraft.band/uploads/2026/file-00000000345081f487b493542e570855.png"
+    "track_artwork": "https://hovercraft.band/uploads/2026/file-00000000345081f487b493542e570855.png",
+    "video": {
+      "label": "White Limousine · Lyric video",
+      "heading": "The lyric video.",
+      "url": "https://youtu.be/8k8gYVFCuTM",
+      "embed": "https://www.youtube.com/embed/8k8gYVFCuTM",
+      "note": "Track three of Doomed To Live, with the lyrics."
+    }
   },
   "crazy": {
     "writer": "Piers \"Charlie Pepper\" Wildman",
@@ -245,7 +252,14 @@
       }
     ],
     "lyrics_artwork": "https://hovercraft.band/uploads/2026/image-20260807142921.jpg",
-    "lyrics_artwork_alt": "The image features a grungy, vintage-looking collage with song lyrics titled CRAZY, a black-and-white photo of a woman with tears, an ashtray with cigarette butts, pills labeled CRAZY PILLS, a lipstick, and various labeled items including a ticket and a badge with phrases like ROCK 'N' ROLL IS REAL BIZARRE and ATMOSPHERE IS EVERYTHING."
+    "lyrics_artwork_alt": "The image features a grungy, vintage-looking collage with song lyrics titled CRAZY, a black-and-white photo of a woman with tears, an ashtray with cigarette butts, pills labeled CRAZY PILLS, a lipstick, and various labeled items including a ticket and a badge with phrases like ROCK 'N' ROLL IS REAL BIZARRE and ATMOSPHERE IS EVERYTHING.",
+    "video": {
+      "label": "Crazy · Lyric video",
+      "heading": "The lyric video.",
+      "url": "https://youtu.be/tcvplOrVp6U",
+      "embed": "https://www.youtube.com/embed/tcvplOrVp6U",
+      "note": "Track four of Doomed To Live, with the lyrics."
+    }
   },
   "concrete-hill": {
     "writer": "Piers \"Charlie Pepper\" Wildman",

@@ -79,4 +79,6 @@ robots: "noindex, nofollow"
 
 ---
 
+*[The whole sorry saga: The Complete Mythology, 1995–2031 →](/archive/the-complete-mythology/)*
+
 *Previously: [A Short Tale of Love and Trust](/archive/a-short-tale/). For the version that sticks to the facts, see [the Story](/story/).*

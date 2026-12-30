@@ -33,6 +33,7 @@ robots: "noindex, nofollow"
   - [Dispatches From The Fourth Estate](#dispatches)
 - [Part III: Epilogue](#part-3)
   - [LISTENER: "The Voice of the Living"](#listener)
+- [Back-Cover Blurb](#blurb)
 
 ---
 
@@ -707,6 +708,23 @@ My criticism is that the chapter undersells its own argument. It frames Hovercra
 **Verdict: ★★★★★. One more than the book. The book explains the machine. This chapter shows what to do with it.**
 
 **LISTENER** has added the Cartergate Rooms, 1996, to its list of unplayed gigs. The list is long. It is the only part of the archive it cannot fill.
+
+## Back-Cover Blurb {#blurb}
+
+Nine months of high-speed antics, thirty years of static, one legendary gig that never happened.
+
+In the dying days of a mid-1990s British summer, four misfits formed Hovercraft and set out to wage war on Britpop orthodoxy under the guidance of self-proclaimed manager Sean Belvoir-Hunter. What followed was a nine-month rampage of blood contracts, imploding local showcases, self-destruction and a six-track demo—before the whole thing blew up, weeks before their big break.
+
+Thirty years later, the voices returned.
+
+Blending Ron Nasty's pub-floor folklore with David "Gol" Marsden's poignant reflections—alongside 2026 WhatsApp timeline autopsies, AI song resurrections, and a dispatch from an imagined 2031 critic—Hovercraft: The Complete Mythology (1995–2031) is part Withnail & I, part Rashomon, and a surprisingly moving tribute to growing old without ever quite growing up.
+
+> "...messy, unapologetically provincial, and proudly dishonest..." Verdict: ★★★★½\
+> — Rolling Stone Archive Review (Fictional Tribute)
+
+Includes the full 1995–2031 text, Interlude: Schrödinger's Cassette, and LISTENER: The Voice of the Living.
+
+Listen to the music at [hovercraft.band](/)
 
 ---
 

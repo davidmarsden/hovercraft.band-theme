@@ -520,73 +520,73 @@ Somewhere, the Holy Grail of 1996 Lincolnshire indie-punk may still exist—unwa
 
 Hovercraft mythology · by Ron Nasty · A reconstruction of actual events, thirty years later.
 
-Pepper: I didn't realise it was only nine months. I thought it was a couple of years 🤣 Must have been because we were awake so much of the time.
+**Pepper:** I didn't realise it was only nine months. I thought it was a couple of years 🤣 Must have been because we were awake so much of the time.
 
-Shimble: I'd agree. Seemed much longer.
+**Shimble:** I'd agree. Seemed much longer.
 
-God: It was only about four months with Dan as our drummer!
+**God:** It was only about four months with Dan as our drummer!
 
-Shimble: I'd have to check my receipts. I remember buying the drum kit with the army payout I got, when the young fella was drumming, and then starting to play with you guys very shortly after that. I remember you all recorded 'Tooting-Brown' and then the young fella's parents didn't like him hanging out with reprobates. Pretty sure it was a year or so, 'cos I used to visit Lady Penelope and her little girl had at least one birthday during that time. I think there's a chance Gol's memory has removed a chunk of time due to drug-taking and mental health relapses. 🤷 But I also can't claim great memory, as it seemed like one very long day 😎 I know we lived in the house for a couple of years, didn't we?
+**Shimble:** I'd have to check my receipts. I remember buying the drum kit with the army payout I got, when the young fella was drumming, and then starting to play with you guys very shortly after that. I remember you all recorded 'Tooting-Brown' and then the young fella's parents didn't like him hanging out with reprobates. Pretty sure it was a year or so, 'cos I used to visit Lady Penelope and her little girl had at least one birthday during that time. I think there's a chance Gol's memory has removed a chunk of time due to drug-taking and mental health relapses. 🤷 But I also can't claim great memory, as it seemed like one very long day 😎 I know we lived in the house for a couple of years, didn't we?
 
-God: I'm only repeating what Ron told me. I can't remember anything!
+**God:** I'm only repeating what Ron told me. I can't remember anything!
 
-Shimble: Well, you can't trust that fucker. Me, Belvoir-Hunter, and Thomo went to Holland in early April 1997, when we stopped living at the Vicar's house. I think I was staying at Boozy Bill's house then, though I wasn't there long—I recall being there at Christmas time doing smack and amphetamines. Don't remember when we moved to the Vicar's after leaving East Ravendale, but I do remember the advert for finding Pepper being drawn up quite soon after we moved in, and then, hey presto, Pepper showed up and the band began to form.
+**Shimble:** Well, you can't trust that fucker. Me, Belvoir-Hunter, and Thomo went to Holland in early April 1997, when we stopped living at the Vicar's house. I think I was staying at Boozy Bill's house then, though I wasn't there long—I recall being there at Christmas time doing smack and amphetamines. Don't remember when we moved to the Vicar's after leaving East Ravendale, but I do remember the advert for finding Pepper being drawn up quite soon after we moved in, and then, hey presto, Pepper showed up and the band began to form.
 
 *(God produces the original, date-marked 1995/96 press release introducing the band and its members.)*
 
-Shimble: (*after seeing the press release*) Wow.
+**Shimble:** (*after seeing the press release*) Wow.
 
-Pepper: Brings back memories. Or a memory, at least.
+**Pepper:** Brings back memories. Or a memory, at least.
 
-God: Yeah, that's all true. We moved to the Vicar's place in summer '95, I think. Pepper turned up maybe in September. We recorded 'Tooting-Brown' at Pete's Pad in October. Piers took a long Xmas holiday and we restarted in February. Jazz Hands played drums at the first Ropewalk gig. You got your kit and played all the gigs afterwards, IIRC. We were done by July.
+**God:** Yeah, that's all true. We moved to the Vicar's place in summer '95, I think. Pepper turned up maybe in September. We recorded 'Tooting-Brown' at Pete's Pad in October. Piers took a long Xmas holiday and we restarted in February. Jazz Hands played drums at the first Ropewalk gig. You got your kit and played all the gigs afterwards, IIRC. We were done by July.
 
-Pepper: Wow.
+**Pepper:** Wow.
 
-Shimble: Well, that's remarkable. I'm with Pepper—it seemed so much longer. But on reflection, my drumming was pretty fucking good for the small amount of time I was banging on them. Seems like I'd put in years of training in a matter of weeks.
+**Shimble:** Well, that's remarkable. I'm with Pepper—it seemed so much longer. But on reflection, my drumming was pretty fucking good for the small amount of time I was banging on them. Seems like I'd put in years of training in a matter of weeks.
 
-Pepper: Yeah, you were the best.
+**Pepper:** Yeah, you were the best.
 
-Shimble: Could've been real good by now.
+**Shimble:** Could've been real good by now.
 
-Pepper: The others were fuck-ups. Not that I remember Jazz Hands.
+**Pepper:** The others were fuck-ups. Not that I remember Jazz Hands.
 
-Shimble: Jazz Hands was a bit of a knob.
+**Shimble:** Jazz Hands was a bit of a knob.
 
-Shimble: (*in reference to "fuck-ups")* As opposed to drug addicts.
+**Shimble:** (*in reference to "fuck-ups")* As opposed to drug addicts.
 
-Pepper: As opposed to consummate professionals.
+**Pepper:** As opposed to consummate professionals.
 
-Nasty: He was a clean-living boy.
+**Nasty:** He was a clean-living boy.
 
-God: He was all right, but he was a jazz drummer and just doing us a favour.
+**God:** He was all right, but he was a jazz drummer and just doing us a favour.
 
-Shimble: Yep. A knob.
+**Shimble:** Yep. A knob.
 
-Pepper: Bloody jazz drummers with their paradiddles.
+**Pepper:** Bloody jazz drummers with their paradiddles.
 
-Shimble: He only drummed 'cos I had to drive cars for Jim's brother for fuck-all cash. Stealing my drummer stool position for jazz kicks. No morals.
+**Shimble:** He only drummed 'cos I had to drive cars for Jim's brother for fuck-all cash. Stealing my drummer stool position for jazz kicks. No morals.
 
-Pepper: I was in a band for a few weeks in Bournemouth when I first got here. The drummer was a bald French bloke we called The Gnome, who had mental issues of some sort. He could do spectacular flourishes on the drums, but couldn't keep time. One time he actually left the stage during the middle of a song to go to the toilet.
+**Pepper:** I was in a band for a few weeks in Bournemouth when I first got here. The drummer was a bald French bloke we called The Gnome, who had mental issues of some sort. He could do spectacular flourishes on the drums, but couldn't keep time. One time he actually left the stage during the middle of a song to go to the toilet.
 
-Shimble: Europeans, eh.
+**Shimble:** Europeans, eh.
 
-Pepper: Right.
+**Pepper:** Right.
 
-Nasty: The Gnome, The Gnome, the shit metronome.
+**Nasty:** The Gnome, The Gnome, the shit metronome.
 
-Shimble: See you all at band practice 🥁
+**Shimble:** See you all at band practice 🥁
 
-Nasty: I've got it pencilled in for December 2056.
+**Nasty:** I've got it pencilled in for December 2056.
 
-Shimble: I can likely make that appointment.
+**Shimble:** I can likely make that appointment.
 
-Belvoir-Hunter: Jesus, nine months—just like the length of pregnancy for birth. Although I struggle to remember the day of conception!
+**Belvoir-Hunter:** Jesus, nine months—just like the length of pregnancy for birth. Although I struggle to remember the day of conception!
 
-Shimble: Hasn't that always been the case for you?
+**Shimble:** Hasn't that always been the case for you?
 
-Belvoir-Hunter: I'm sure Pepper is the father, mate.
+**Belvoir-Hunter:** I'm sure Pepper is the father, mate.
 
-Shimble: Perhaps the godfather.
+**Shimble:** Perhaps the godfather.
 
 ### St Pokey of the Transit {#st-pokey}
 
@@ -638,47 +638,47 @@ Illustrate Magazine called it "a marriage of human memory and machine precision,
 
 By the time the twin transmissions of Doomed To Live and Oh Yeah landed on December 5th, 2026, the group chat—long since reconvened across disparate postcodes—was buzzing like a shoddily earthed Marshall stack.
 
-God: (*drops a link into the chat*) The Big Takeover just ran a review. Says 'Concrete Hill' could have opened for the Happy Mondays and that 'Now You're God' proves how ahead of our time we were.
+**God:** (*drops a link into the chat*) The Big Takeover just ran a review. Says 'Concrete Hill' could have opened for the Happy Mondays and that 'Now You're God' proves how ahead of our time we were.
 
-Nasty: Ahead of our time? We couldn't even turn up on time at the Hippy's shit pit.
+**Nasty:** Ahead of our time? We couldn't even turn up on time at the Hippy's shit pit.
 
-Shimble: Speak for yourself, I was busy driving cars for Jim's brother for fuck-all cash. Hang on—did they mention the drumming?
+**Shimble:** Speak for yourself, I was busy driving cars for Jim's brother for fuck-all cash. Hang on—did they mention the drumming?
 
-God: "Snap of crisp drums" in Plastic Magazine. And Cougar Microbes called us "proto-Libertines" with "shabby, rough-cornered charm."
+**God:** "Snap of crisp drums" in Plastic Magazine. And Cougar Microbes called us "proto-Libertines" with "shabby, rough-cornered charm."
 
-Pepper: Shabby?! I'll have you know it's vintage chic. What else did they say?
+**Pepper:** Shabby?! I'll have you know it's vintage chic. What else did they say?
 
-Nasty: Dave Franklin at Dancing About Architecture says "Boy, did they have the songs!" Mind you, half the blogs keep lazily dropping the O-word whenever they hear a guitar from 1996.
+**Nasty:** Dave Franklin at Dancing About Architecture says "Boy, did they have the songs!" Mind you, half the blogs keep lazily dropping the O-word whenever they hear a guitar from 1996.
 
-God: Oasis?
+**God:** Oasis?
 
-Nasty: Yeah. Critiqued as 'post-modern'! More like pure pro-copyist! It made me laugh then and it makes me laugh now.
+**Nasty:** Yeah. Critiqued as 'post-modern'! More like pure pro-copyist! It made me laugh then and it makes me laugh now.
 
-God: True. Nicking T. Rex riffs and Beatles chords in parkas isn't post-modernism.
+**God:** True. Nicking T. Rex riffs and Beatles chords in parkas isn't post-modernism.
 
-Nasty: Exactly. Smashing genres together without asking permission, that's post-modern. I'll tolerate a Blur comparison at a push, because at least they had an air of irony, but we were never Britpop copyists. We belonged with Bowie, The Pistols, The Jam, The Only Ones, The Velvets, The Clash, The Who, Led Zep, and the 60s FreakBeat scene. Punks in Parkas is closer to the mark.
+**Nasty:** Exactly. Smashing genres together without asking permission, that's post-modern. I'll tolerate a Blur comparison at a push, because at least they had an air of irony, but we were never Britpop copyists. We belonged with Bowie, The Pistols, The Jam, The Only Ones, The Velvets, The Clash, The Who, Led Zep, and the 60s FreakBeat scene. Punks in Parkas is closer to the mark.
 
-Pepper: Peter Perrett meets the 60s Freaks in a damp Victorian semi in Grimechester. Now that's a headline.
+**Pepper:** Peter Perrett meets the 60s Freaks in a damp Victorian semi in Grimechester. Now that's a headline.
 
-Shimble: I've got a damp Victorian semi!
+**Shimble:** I've got a damp Victorian semi!
 
-Pepper: Nice to know.
+**Pepper:** Nice to know.
 
-God: Funny reading them talk about the "emotional volatility" in the tracks, though. Looking back, we never actually talked about any of it at the time.
+**God:** Funny reading them talk about the "emotional volatility" in the tracks, though. Looking back, we never actually talked about any of it at the time.
 
-Nasty: We were as hard as nails and emotional cripples.
+**Nasty:** We were as hard as nails and emotional cripples.
 
-Shimble: Speak for yourself, I'm a delicate antipodean flower. Good bloody job I read that Stick Control book in '96, though. Imagine if Jazz Hands had stayed on the stool—we'd have sounded like a shit wedding band.
+**Shimble:** Speak for yourself, I'm a delicate antipodean flower. Good bloody job I read that Stick Control book in '96, though. Imagine if Jazz Hands had stayed on the stool—we'd have sounded like a shit wedding band.
 
-Pepper: Paradiddles everywhere. Disaster averted.
+**Pepper:** Paradiddles everywhere. Disaster averted.
 
-Belvoir-Hunter: Gentlemen, this is monumental. The Indie Grid, Lost In The Manor, Plastic Magazine—we're practically international sensations. Which brings me to the matter of back-royalties, publishing splits, and my standard 23% management fee compounded from July 1996...
+**Belvoir-Hunter:** Gentlemen, this is monumental. The Indie Grid, Lost In The Manor, Plastic Magazine—we're practically international sensations. Which brings me to the matter of back-royalties, publishing splits, and my standard 23% management fee compounded from July 1996...
 
-Shimble: Fuck me, are we back to the Law of Fives!? I thought you were St Pokey of the Transit, foregoing all things material for a simple life in the woods.
+**Shimble:** Fuck me, are we back to the Law of Fives!? I thought you were St Pokey of the Transit, foregoing all things material for a simple life in the woods.
 
-Pepper: Have you found my sausages yet?
+**Pepper:** Have you found my sausages yet?
 
-Belvoir-Hunter: Still in litigation with Malcolm Malcolm, dear boy. Watch this space.
+**Belvoir-Hunter:** Still in litigation with Malcolm Malcolm, dear boy. Watch this space.
 
 Thirty years after vanishing before their August 4th County Hotel date, Hovercraft had finally achieved critical acclaim, thirty-year-lead-time T-shirts, and a high-resolution digital storefront—on their own gloriously uncategorisable terms.
 
